@@ -11,7 +11,7 @@ public class GameManager : MonoBehaviour
     public GameObject[] availableObjects;
     public string[] inventoryObjects;
     public int objectPoolSize;
-    // Post proccessing effects
+    // Post proccessing effects (Declaration)
     GameObject static_eff;
     // Misc
     public float gameTimer;
@@ -102,3 +102,4 @@ public class GameManager : MonoBehaviour
     }
     
 }
+
